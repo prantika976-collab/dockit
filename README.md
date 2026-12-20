@@ -4,53 +4,59 @@
 
 **Buy smarter. Stay organised. Stay in control.**
 
-Dockit is an all-in-one purchase management and personal finance platform designed to bring everyday financial planning, purchase organisation and purchase protection into one place.
+Dockit is an all-in-one purchase management and personal finance platform that brings financial planning, everyday purchases, purchase protection and financial reviews together in one place.
 
-Managing money is not just about tracking what has already been spent. It starts with planning how that money should be used, continues with making and managing purchases, and involves keeping track of the responsibilities that come with them. Over time, it also means understanding spending patterns and reviewing financial progress.
+Managing money is more than keeping track of what has already been spent. It begins with deciding how money should be used, continues with managing everyday expenses and purchases, and involves staying on top of financial responsibilities. It also means understanding how everything adds up over time.
 
-Dockit brings these connected activities together in a single workspace.
-
----
-
-\<p align="center">   \<img src="./src/assets/hero.png" alt="Dockit visual" width="220"/> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)" alt="React"/>   \<img src="[https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-8-646CFF?logo=vite\&logoColor=white)" alt="Vite"/>   \<img src="[https://img.shields.io/badge/Firebase-Authentication%20%26%20Firestore-FFCA28?logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-Authentication%20%26%20Firestore-FFCA28?logo=firebase\&logoColor=black)" alt="Firebase"/>   \<img src="[https://img.shields.io/badge/Google%20Gemini-AI%20Integration-4285F4?logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google%20Gemini-AI%20Integration-4285F4?logo=googlegemini\&logoColor=white)" alt="Google Gemini"/>   \<img src="[https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs\&logoColor=white)" alt="Node.js"/>   \<img src="[https://img.shields.io/badge/Express-API-000000?logo=express&logoColor=white](https://img.shields.io/badge/Express-API-000000?logo=express\&logoColor=white)" alt="Express"/> \</p>
+Dockit connects these activities into one organised experience — helping users plan their finances, manage their purchases, keep important information accessible and stay informed about their financial activity.
 
 ---
 
-## The idea behind Dockit
+![Dockit](./src/assets/hero.png)
 
-Personal finance and purchase management are closely connected, but they are often handled through separate tools.
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Authentication%20%26%20Firestore-FFCA28?logo=firebase&logoColor=black)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI%20Integration-4285F4?logo=googlegemini&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-API-000000?logo=express&logoColor=white)
 
-Budgets may be maintained in spreadsheets, expenses in tracking applications, receipts in email inboxes or galleries, and warranty information in paper documents. Bills and other financial commitments require yet another system of reminders.
+---
 
-The result is fragmented information and unnecessary effort.
+## The Idea Behind Dockit
 
-Dockit approaches this differently. Rather than treating financial planning, spending, purchases and purchase protection as unrelated activities, it connects them into one continuous experience.
+Personal finance and purchase management are closely connected, yet they are often handled through separate tools.
 
-The journey begins with planning, moves into everyday financial activity and purchase management, and concludes with meaningful reviews of how things are progressing.
+Budgets may be maintained in spreadsheets, expenses in tracking applications, receipts in email inboxes or galleries, and warranty information in paper documents. Bills and other financial commitments require additional tracking and reminders.
 
-## 1. Financial Hub — Plan your money
+This fragmentation makes it harder to maintain a clear picture of one's finances.
+
+Dockit approaches this by connecting the different stages of everyday financial management. Users can start by planning their income and budgets, manage purchases and expenses as they happen, keep track of important purchase-related information, and review their financial activity over time.
+
+## 1. Financial Hub — Plan Your Money
 
 Financial planning is where the Dockit experience begins.
 
-The Financial Hub gives users a dedicated space to understand their income, plan monthly budgets, record expenses and manage financial commitments. Instead of only looking at money after it has been spent, users can organise their finances in advance and keep track of how their plans evolve.
+The Financial Hub provides a dedicated space to organise income, create monthly budgets, record expenses and manage financial commitments. It helps users plan how their money should be allocated and keep track of how those plans evolve.
 
-### Income planning
+### Income Planning
 
-Users can record different sources of income, specify their payment frequencies and view monthly-normalised income estimates. Variable income can also be accounted for separately.
+- Add multiple sources of income.
+- Specify income frequencies.
+- View monthly-normalised income estimates.
+- Account for variable income separately.
 
-### Monthly budget planning
+### Monthly Budget Planning
 
-Create a monthly budget and allocate money across spending purposes using either fixed amounts or percentage-based allocations.
+Create a monthly budget and allocate money across different spending purposes.
 
-This provides a structured starting point for managing planned spending rather than relying entirely on memory.
+Users can choose between fixed-amount allocations and percentage-based allocations, making it easier to organise planned spending according to their priorities.
 
-### Expense management
+### Expense Management
 
-Record expenses manually and organise spending according to its purpose and budget allocation. Purchases managed through Dockit can also contribute to the financial activity being reviewed.
+Record expenses manually and organise them according to their spending purpose and budget allocation. Purchases recorded through Dockit can also contribute to the financial activity being reviewed.
 
-### Bills and financial obligations
+### Bills and Financial Obligations
 
 Keep track of financial responsibilities in one place, including:
 
@@ -59,46 +65,44 @@ Keep track of financial responsibilities in one place, including:
 - Insurance payments
 - Investments and SIP contributions
 - Taxes and subscriptions
-- Education fees and other recurring financial commitments
+- Education fees and other financial obligations
 
-Users can record full or partial payments and monitor outstanding amounts and due dates.
+Users can record full or partial payments, monitor outstanding amounts and keep track of due dates.
 
-### Multiple currencies
+### Multi-Currency Support
 
 Dockit supports ten selectable currencies:
 
-| Currency          | Code |
-| ----------------- | ---- |
-| US Dollar         | USD  |
-| Euro              | EUR  |
-| British Pound     | GBP  |
-| Indian Rupee      | INR  |
-| Japanese Yen      | JPY  |
-| Chinese Yuan      | CNY  |
-| Canadian Dollar   | CAD  |
-| Australian Dollar | AUD  |
-| Swiss Franc       | CHF  |
-| Singapore Dollar  | SGD  |
+| Currency | Code |
+|---|---|
+| US Dollar | USD |
+| Euro | EUR |
+| British Pound | GBP |
+| Indian Rupee | INR |
+| Japanese Yen | JPY |
+| Chinese Yuan | CNY |
+| Canadian Dollar | CAD |
+| Australian Dollar | AUD |
+| Swiss Franc | CHF |
+| Singapore Dollar | SGD |
 
-The selected currency controls how amounts are displayed and the currency used for new entries. Existing records retain their saved currency. The selector does not perform live foreign-exchange conversion.
+The selected currency controls how amounts are displayed and the currency used for new entries. Existing records retain their saved currency. Currency selection does not perform live foreign-exchange conversion.
 
 ---
 
-## 2. Purchase Management — Keep everything organised
+## 2. Purchase Management — Keep Everything Organised
 
-Once financial plans are in place, everyday purchases become another important part of the picture.
+With financial plans in place, everyday purchases become another part of the picture.
 
-Receipts, product details, seller information and payment records can become difficult to organise, especially when purchases are spread across different stores and platforms.
+Receipts, product details, seller information and payment records can quickly become scattered across different stores, platforms and documents. Dockit provides a centralised workspace to manage purchase information, whether users add purchases manually or use AI-assisted receipt scanning.
 
-Dockit provides a centralised purchase management workspace where users can add purchases manually or use AI-assisted receipt scanning.
-
-### AI-powered receipt scanning
+### AI-Powered Receipt Scanning
 
 Dockit integrates Google's Gemini API to extract relevant information from uploaded receipts.
 
-Instead of manually entering every purchase detail, users can upload a receipt and let the AI-assisted extraction process identify available information.
+Users can upload a receipt instead of manually entering every purchase detail. The AI-assisted extraction process identifies available information and returns structured purchase details.
 
-Depending on what is present on the receipt, extracted details can include:
+Depending on the information present on the receipt, this can include:
 
 - Product and item names
 - Seller and brand/manufacturer information
@@ -111,33 +115,31 @@ Depending on what is present on the receipt, extracted details can include:
 
 Users can review and manage the extracted information as part of their purchase records.
 
-### Centralised purchase records
+### Centralised Purchase Records
 
-Keep purchase information organised in one place, with details that can be revisited whenever needed.
-
-The purchase management experience is designed to make it easier to find relevant information without searching through old receipts, emails or scattered documents.
+Keep purchase information organised in one place, making it easier to revisit product details, seller information, prices and other relevant records whenever needed.
 
 ---
 
-## 3. Purchase Protection — Stay ahead of important dates
+## 3. Purchase Protection — Stay Ahead of Important Dates
 
-A purchase does not end when the payment is made. Return windows, warranty periods and product-specific dates can all matter later.
+Managing a purchase does not end when the payment is made. Return periods, warranty coverage and product-specific dates can all become important later.
 
-Dockit helps users keep track of these details so that important deadlines are less likely to be overlooked.
+Dockit helps users keep these details accessible and track the dates that may require attention.
 
-### Return deadline tracking
+### Return Deadline Tracking
 
-Keep track of applicable return periods and deadlines associated with purchases. Users can identify purchases that may require attention before their return windows expire.
+Keep track of applicable return periods and deadlines associated with purchases, helping users identify purchases that may need attention before their return windows expire.
 
-### Warranty tracking
+### Warranty Tracking
 
 Store warranty-related information alongside purchase records, making it easier to revisit warranty details when a product needs attention.
 
-### Product date tracking
+### Product Date Tracking
 
 Keep track of relevant product dates, including expiry, best-before and use-by information where available.
 
-### In-app reminders
+### In-App Reminders
 
 Dockit brings important dates and upcoming responsibilities into its reminder experience.
 
@@ -148,79 +150,78 @@ Reminders cover relevant purchase and financial events, including:
 - Product expiry dates
 - Bills and financial obligations
 
-These reminders are available within the application. They do not currently include push notifications, SMS or email delivery.
+Reminders are currently available within the application. Push notifications, SMS and email delivery are not implemented.
 
 ---
 
-## 4. Financial Reviews — Understand the bigger picture
+## 4. Financial Reviews — Understand the Bigger Picture
 
-Planning and recording financial activity are important, but understanding how that activity adds up over time is equally valuable.
+Planning finances and recording transactions are important, but understanding how financial activity adds up over time is equally valuable.
 
 Dockit's Financial Reviews bring together relevant financial information to help users look beyond individual transactions and understand their financial activity across different periods.
 
-### Live financial reviews
+### Live Financial Reviews
 
-Financial Reviews update as relevant purchases, expenses and payments are recorded. This means users can see changes reflected in their financial overview rather than relying solely on manually prepared summaries.
+Financial Reviews update as relevant purchases, expenses and payments are recorded. This allows users to see changes reflected in their financial overview rather than relying entirely on manually prepared summaries.
 
-### Multiple review periods
+### Multiple Review Periods
 
 Dockit supports four review periods:
 
-| Review      | What it helps users examine                   |
-| ----------- | --------------------------------------------- |
-| Monthly     | Financial activity within an individual month |
-| Quarterly   | Activity across a three-month period          |
-| Half-yearly | A broader six-month financial overview        |
-| Annual      | Financial activity across the year            |
+| Review Period | Overview |
+|---|---|
+| Monthly | Financial activity within an individual month |
+| Quarterly | Activity across a three-month period |
+| Half-yearly | A broader six-month financial overview |
+| Annual | Financial activity across the year |
 
 Previous months are retained for historical review. Surplus from a previous month is treated as savings rather than automatically being carried into the next month's category budgets.
 
-Together, these reviews connect everyday financial activity with a broader understanding of spending, payments and budget performance.
+These reviews connect everyday financial activity with a broader understanding of spending, payments and budget performance.
 
 ---
 
-## How Dockit brings everything together
+## How Dockit Brings Everything Together
 
-The following overview illustrates how the different parts of Dockit connect.
+The different parts of Dockit are designed to work as a connected experience rather than isolated tools.
 
-### The user journey
+### The User Journey
 
 ```mermaid
 flowchart TD
-    A["Start with Financial Planning"] --> B["Set Up Income"]
-    B --> C["Create Monthly Budgets"]
-    C --> D["Record Expenses and Financial Obligations"]
-    D --> E["Manage Everyday Purchases"]
-    E --> F["Add Purchases Manually or Scan Receipts"]
-    F --> G["Organise Purchase Information"]
-    G --> H["Track Returns, Warranties and Product Dates"]
-    H --> I["Receive In-App Reminders"]
-    I --> J["Review Financial Activity"]
-    J --> K["Monthly, Quarterly, Half-Yearly and Annual Reviews"]
-    K --> L["Make More Informed Financial Decisions"]
+    A["Financial Planning"] --> B["Income and Budget Setup"]
+    B --> C["Expenses and Financial Obligations"]
+    C --> D["Everyday Purchase Management"]
+    D --> E["Manual Entries and AI Receipt Scanning"]
+    E --> F["Organised Purchase Records"]
+    F --> G["Purchase Protection"]
+    G --> H["Return, Warranty and Product Date Tracking"]
+    H --> I["In-App Reminders"]
+    I --> J["Financial Reviews"]
+    J --> K["Monthly, Quarterly, Half-Yearly and Annual"]
 ```
 
-### Receipt scanning workflow
+### AI Receipt Scanning Workflow
 
 ```mermaid
 flowchart TD
-    A["Upload a Receipt"] --> B["Express API Receives the File"]
-    B --> C["Gemini AI Processes the Receipt"]
-    C --> D["Extract Available Purchase Details"]
-    D --> E["Return Structured Information"]
+    A["Upload Receipt"] --> B["Express API Receives File"]
+    B --> C["Google Gemini Processes Receipt"]
+    C --> D["Extract Available Purchase Information"]
+    D --> E["Return Structured Details"]
     E --> F["Review and Manage Purchase Record"]
     F --> G["Track Relevant Purchase Dates"]
 ```
 
-### Financial activity workflow
+### Financial Activity Workflow
 
 ```mermaid
 flowchart TD
     A["Financial Hub"] --> B["Income and Budget Plans"]
     B --> C["Purchases and Manual Expenses"]
     C --> D["Financial Obligations"]
-    D --> E["Record Full or Partial Payments"]
-    E --> F["Update Financial Activity"]
+    D --> E["Full or Partial Payment Recording"]
+    E --> F["Updated Financial Activity"]
     F --> G["Financial Reviews"]
     G --> H["Monthly"]
     G --> I["Quarterly"]
@@ -247,28 +248,28 @@ flowchart TB
     API --> FE
 
     AUTH --> USER["Authenticated User"]
-    DB --> DATA["User-specific Financial and Purchase Data"]
+    DB --> DATA["User-Specific Financial and Purchase Data"]
 ```
 
-### Technology stack
+### Technology Stack
 
-| Layer              | Technologies            |
-| ------------------ | ----------------------- |
-| Frontend           | React, Vite, CSS        |
-| Backend            | Node.js, Express        |
-| Authentication     | Firebase Authentication |
-| Database           | Cloud Firestore         |
-| AI integration     | Google Gemini API       |
-| Receipt processing | Multer, Gemini API      |
-| Icons              | Lucide React            |
+| Layer | Technologies |
+|---|---|
+| Frontend | React, Vite, CSS |
+| Backend | Node.js, Express |
+| Authentication | Firebase Authentication |
+| Database | Cloud Firestore |
+| AI Integration | Google Gemini API |
+| Receipt Processing | Multer, Gemini API |
+| Icons | Lucide React |
 
 ---
 
-## Built with security and data separation in mind
+## Security and Data Handling
 
 Dockit uses Firebase Authentication to identify users and Cloud Firestore to store application data.
 
-The Firestore security rules are designed around user-specific access, so authenticated users can access their own records rather than other users' purchase and financial information.
+The Firestore security rules are designed around user-specific access, allowing authenticated users to access their own records rather than other users' purchase and financial information.
 
 The Gemini API key is intended to remain on the server side and is not included in the frontend configuration.
 
@@ -284,20 +285,20 @@ Firebase security rules should be deployed to the Firebase project before using 
 - A Firebase project
 - A Google Gemini API key
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/prantika976-collab/dockit.git
 cd dockit
 ```
 
-### 2. Install dependencies
+### 2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Configure environment variables
+### 3. Configure Environment Variables
 
 Create a `.env` file in the project root using `.env.example` as a reference.
 
@@ -330,7 +331,7 @@ For detailed instructions, refer to [README-FIREBASE-SETUP.md](./README-FIREBASE
 
 Follow [README-API-SETUP.md](./README-API-SETUP.md) to configure the receipt-extraction backend.
 
-### 6. Run Dockit locally
+### 6. Run Dockit Locally
 
 ```bash
 npm run dev
@@ -344,9 +345,9 @@ The application will be available at the local Vite development URL displayed in
 
 ## Current Scope and Limitations
 
-Dockit is an actively developed application. The following distinctions describe its current implementation:
+Dockit is an actively developed application. Its current implementation has the following limitations:
 
-- Reminders are available in the application; push notifications, SMS and email reminders are not currently implemented.
+- Reminders are available within the application; push notifications, SMS and email reminders are not currently implemented.
 - Currency selection supports multiple currencies but does not provide live foreign-exchange conversion.
 - Existing purchase records retain their saved currency.
 - Financial obligations support payment recording, including partial payments, but are not automatically regenerated as recurring transactions.
