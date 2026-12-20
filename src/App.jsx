@@ -125,6 +125,8 @@ function App() {
   const [ocrMessage, setOcrMessage] = useState('')
   const [mobileMenu, setMobileMenu] = useState(false)
   const fileRef = useRef(null)
+  const purchaseSavingRef = useRef(false)
+  const [purchaseSaving, setPurchaseSaving] = useState(false)
 
   useEffect(() => onAuthStateChanged(auth, nextUser => {
     setUser(nextUser)
@@ -327,24 +329,67 @@ function App() {
     setModal(true)
   }
 
-  const handleSave = async (e) => {
-    e.preventDefault()
-    if (!form.name.trim() || !form.date || !user) return
-    const numberFields = ['price', 'unitPrice', 'subtotal', 'discount', 'tax', 'quantity', 'returnDays', 'warrantyMonths']
-    const existing = purchases.find(p => String(p.id) === String(editingId))
-    const item = { ...form, id: String(editingId || Date.now()), name: form.name.trim(), store: form.store.trim() || 'Not specified', returned: existing?.returned || false, receipt: editingId ? existing?.receipt : mode === 'scan' }
-    numberFields.forEach(key => { item[key] = form[key] === '' ? null : Number(form[key]) })
-    if (!item.category || !CATEGORIES.includes(item.category)) item.category = inferCategory(item.name)
-    try {
-      await setDoc(doc(db, 'users', user.uid, 'purchases', String(item.id)), item)
-      setPurchases(prev => editingId ? prev.map(p => String(p.id) === String(editingId) ? item : p) : [item, ...prev])
-      setModal(false)
-      setForm({ ...initialForm, currency })
-    } catch (error) {
-      console.error('Purchase save failed:', error)
-      setOcrMessage('Could not save this purchase to your cloud account. Please check your connection and try again.')
-    }
+  
+const handleSave = async (e) => {
+  e.preventDefault()
+
+  if (!form.name.trim() || !form.date || !user) return
+
+  // Prevent multiple submissions while a save is in progress.
+  if (purchaseSavingRef.current) return
+
+  purchaseSavingRef.current = true
+  setPurchaseSaving(true)
+
+  const numberFields = [
+    'price', 'unitPrice', 'subtotal', 'discount', 'tax',
+    'quantity', 'returnDays', 'warrantyMonths'
+  ]
+
+  const existing = purchases.find(
+    p => String(p.id) === String(editingId)
+  )
+
+  const item = {
+    ...form,
+    id: String(editingId || Date.now()),
+    name: form.name.trim(),
+    store: form.store.trim() || 'Not specified',
+    returned: existing?.returned || false,
+    receipt: editingId ? existing?.receipt : mode === 'scan'
   }
+
+  numberFields.forEach(key => {
+    item[key] = form[key] === '' ? null : Number(form[key])
+  })
+
+  if (!item.category || !CATEGORIES.includes(item.category)) {
+    item.category = inferCategory(item.name)
+  }
+
+  try {
+    await setDoc(
+      doc(db, 'users', user.uid, 'purchases', String(item.id)),
+      item
+    )
+
+    // Do not manually update purchases here.
+    // The Firestore onSnapshot listener handles the UI update.
+
+    setModal(false)
+    setForm({ ...initialForm, currency })
+
+  } catch (error) {
+    console.error('Purchase save failed:', error)
+    setOcrMessage(
+      'Could not save this purchase to your cloud account. Please check your connection and try again.'
+    )
+  } finally {
+    purchaseSavingRef.current = false
+    setPurchaseSaving(false)
+  }
+}
+
 
   const handleReceipt = async (file) => {
     if (!file) return
