@@ -2,6 +2,7 @@ import 'dotenv/config'
 import express from 'express'
 import multer from 'multer'
 import { GoogleGenAI } from '@google/genai'
+import { fileURLToPath } from 'node:url'
 
 const app = express()
 const port = Number(process.env.PORT || 3001)
@@ -101,9 +102,23 @@ Extraction rules:
   }
 })
 
+// Keep unknown API requests as JSON responses instead of returning the React app.
+app.use('/api', (_req, res) => {
+  res.status(404).json({ error: 'API endpoint not found.' })
+})
+
+// Serve the production Vite build from the same Render web service.
+const distPath = fileURLToPath(new URL('./dist/', import.meta.url))
+app.use(express.static(distPath))
+
+// React client-side routing: send non-API page requests to the Vite entry point.
+app.get(/.*/, (_req, res) => {
+  res.sendFile(fileURLToPath(new URL('./dist/index.html', import.meta.url)))
+})
+
 app.use((error, _req, res, _next) => {
   if (error instanceof multer.MulterError && error.code === 'LIMIT_FILE_SIZE') return res.status(413).json({ error: 'Receipt image is too large. Maximum size is 10 MB.' })
   if (error) return res.status(400).json({ error: error.message || 'Invalid upload.' })
 })
 
-app.listen(port, () => console.log(`Dockit API server listening on http://localhost:${port}`))
+app.listen(port, '0.0.0.0', () => console.log(`Dockit server listening on port ${port}`))
