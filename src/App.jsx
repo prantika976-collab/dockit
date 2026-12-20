@@ -870,8 +870,8 @@ const handleSave = async (e) => {
 
               <div className="form-actions">
                 <button type="button" className="secondary-button" onClick={() => setModal(false)}>Cancel</button>
-               <button type="submit" className="primary-button" disabled={purchaseSaving}> <CheckCircle2 size={17} /> {purchaseSaving ? 'Saving...' : editingId ? 'Save changes' : 'Save purchase'} </button>
-            </form>
+                <button type="submit"  className="primary-button"  disabled={purchaseSaving}>  <CheckCircle2 size={17} />  {purchaseSaving ? 'Saving...' : editingId ? 'Save changes' : 'Save purchase'} </button>
+
           </div>
         </div>
       )}
